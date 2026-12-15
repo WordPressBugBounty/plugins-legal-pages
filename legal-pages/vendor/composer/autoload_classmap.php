@@ -13,7 +13,6 @@ return array(
     'LegalPage\\API\\Smart_Policy' => $baseDir . '/app/API/Smart_Policy.php',
     'LegalPage\\Controllers\\Admin\\Menu' => $baseDir . '/app/Controllers/Admin/Menu.php',
     'LegalPage\\Controllers\\Admin\\ProUpdateNotice' => $baseDir . '/app/Controllers/Admin/ProUpdateNotice.php',
-    'LegalPage\\Controllers\\Admin\\Promo' => $baseDir . '/app/Controllers/Admin/Promo.php',
     'LegalPage\\Controllers\\Common\\API' => $baseDir . '/app/Controllers/Common/API.php',
     'LegalPage\\Controllers\\Common\\Assets' => $baseDir . '/app/Controllers/Common/Assets.php',
     'LegalPage\\Controllers\\Common\\RegionContent' => $baseDir . '/app/Controllers/Common/RegionContent.php',

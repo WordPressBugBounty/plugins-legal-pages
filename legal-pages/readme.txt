@@ -3,7 +3,7 @@ Contributors: wpWax
 Tags: GDPR, Privacy Policy, Terms and conditions, Cookie banner, Cookie notice, Legal compliance, Legal templates, Website legal requirements, Legal pages generator, GDPR compliance, CCPA compliance, DMCA compliance
 Requires at least: 4.0
 Tested up to: 7.1
-Stable tag: 1.8.3
+Stable tag: 1.8.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -274,6 +274,12 @@ https://legalpagespro.com/documentation/
 
 
 == Changelog ==
+= 1.8.4 =
+
+**Free**
+* New: A "Get 20% off Legal Pages Pro" notice on the All Legal Pages screen. It shows only to administrators without a Pro license, and you can close it
+* Update: Removed the Black Friday sale notices and banners, which ended on December 5
+
 = 1.8.3 =
 
 **Free**

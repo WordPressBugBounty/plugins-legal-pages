@@ -529,8 +529,8 @@ class Settings {
     // Dismissible admin SPA notices (per user)
     // ────────────────────────────────────────────────
 
-    // bf_2026_*: Black Friday 2026 notices (Controllers\Admin\Promo), remove after the sale.
-    const DISMISSIBLE_NOTICES = [ 'cookie_scan', 'bf_2026_bar', 'bf_2026_hero' ];
+    // pro_discount_20: "Get 20% off Legal Pages Pro" notice on All Legal Pages (ProDiscountNotice.jsx).
+    const DISMISSIBLE_NOTICES = [ 'cookie_scan', 'pro_discount_20' ];
     const DISMISSED_NOTICES_META = 'adl_lp_dismissed_notices';
 
     public static function get_dismissed_notices( $user_id = 0 ) {

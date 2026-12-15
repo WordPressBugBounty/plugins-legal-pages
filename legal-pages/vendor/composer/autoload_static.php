@@ -81,7 +81,6 @@ class ComposerStaticIniteafca9a0a048ee1c601e33bf4c471239
         'LegalPage\\API\\Smart_Policy' => __DIR__ . '/../..' . '/app/API/Smart_Policy.php',
         'LegalPage\\Controllers\\Admin\\Menu' => __DIR__ . '/../..' . '/app/Controllers/Admin/Menu.php',
         'LegalPage\\Controllers\\Admin\\ProUpdateNotice' => __DIR__ . '/../..' . '/app/Controllers/Admin/ProUpdateNotice.php',
-        'LegalPage\\Controllers\\Admin\\Promo' => __DIR__ . '/../..' . '/app/Controllers/Admin/Promo.php',
         'LegalPage\\Controllers\\Common\\API' => __DIR__ . '/../..' . '/app/Controllers/Common/API.php',
         'LegalPage\\Controllers\\Common\\Assets' => __DIR__ . '/../..' . '/app/Controllers/Common/Assets.php',
         'LegalPage\\Controllers\\Common\\RegionContent' => __DIR__ . '/../..' . '/app/Controllers/Common/RegionContent.php',

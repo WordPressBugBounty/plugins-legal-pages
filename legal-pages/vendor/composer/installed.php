@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpwax/legal-page',
-        'pretty_version' => 'v1.8.3',
-        'version' => '1.8.3.0',
-        'reference' => 'a8fba16342881b6dbad94848ecc2f251fe4c5dc1',
+        'pretty_version' => 'v1.8.4',
+        'version' => '1.8.4.0',
+        'reference' => '8bb6e788bb13026a6f45c3425ffc9e46a05e3108',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -80,9 +80,9 @@
             'dev_requirement' => false,
         ),
         'wpwax/legal-page' => array(
-            'pretty_version' => 'v1.8.3',
-            'version' => '1.8.3.0',
-            'reference' => 'a8fba16342881b6dbad94848ecc2f251fe4c5dc1',
+            'pretty_version' => 'v1.8.4',
+            'version' => '1.8.4.0',
+            'reference' => '8bb6e788bb13026a6f45c3425ffc9e46a05e3108',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
